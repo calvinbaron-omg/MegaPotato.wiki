@@ -1,4 +1,5 @@
 🎮 Game Scripts Summary
+
 🧙‍♂️ PLAYER SCRIPTS
 PlayerMovement.cs
 Purpose: Handles player movement and rotation
