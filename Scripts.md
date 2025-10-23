@@ -1,6 +1,7 @@
 🎮 Game Scripts Summary
 
 🧙‍♂️ PLAYER SCRIPTS
+
 PlayerMovement.cs
 Purpose: Handles player movement and rotation
 Controls: WASD/Arrow keys for movement, automatic rotation toward movement direction
@@ -27,6 +28,7 @@ Features: Auto-finds player health component, real-time UI updates
 Interacts with: PlayerHealth (reads current health values)
 
 🔥 SPELL SYSTEM
+
 SpellProjectile.cs (Base Class)
 Purpose: Base functionality for all projectiles
 Features: Movement, collision detection, lifetime management
@@ -43,6 +45,7 @@ Stats: 1.2s base cooldown, 30% slow chance, 3m AOE radius
 Interacts with: EnemyStatus (applies slow), EnemyHealth (deals damage)
 
 👾 ENEMY SYSTEM
+
 EnemyHealth.cs (inherits from Health)
 Purpose: Enemy-specific health and death handling
 Features: Kill tracking, automatic destruction on death
@@ -64,6 +67,7 @@ Features: Wave-based spawning, distance-based positioning, random enemy selectio
 Interacts with: All enemy prefabs (creates instances)
 
 🎯 GAME MANAGEMENT
+
 GameManager.cs
 Purpose: Overall game state management
 Features: Game over handling, scene restarting, time control
@@ -80,12 +84,14 @@ Features: Offset positioning, look-at targeting, smooth movement
 Interacts with: Player transform (follows position)
 
 🌍 ENVIRONMENT
+
 VariedGroundGenerator.cs
 Purpose: Procedural ground creation
 Features: Grid-based plane generation, material variation system
 Interacts with: Ground materials (applies textures)
 
 🔗 KEY INTERACTION FLOW
+
 Player Movement → Animation Controller → Visual feedback
 Enemy Spawner → Enemy Movement → Player Health (damage)
 Player AutoAttack → Spell Creation → Enemy Health/Status → Score Manager
