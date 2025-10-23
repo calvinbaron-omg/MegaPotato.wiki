@@ -27,6 +27,11 @@ Purpose: Updates health bar display
 Features: Auto-finds player health component, real-time UI updates
 Interacts with: PlayerHealth (reads current health values)
 
+PlayerStats.cs (Base Class)
+Purpose: Handles player base stats
+Features: Not yet implemented
+Interacts with: Items and powerups (Not yet implemented)
+
 🔥 SPELL SYSTEM
 
 SpellProjectile.cs (Base Class)
@@ -65,6 +70,11 @@ EnemySpawner.cs
 Purpose: Continuous enemy spawning system
 Features: Wave-based spawning, distance-based positioning, random enemy selection
 Interacts with: All enemy prefabs (creates instances)
+
+Health.cs (Base Class)
+Purpose: Base class for handling health
+Features: Handles death an damage taken
+Interacts with: Interacts with Enemy Health and Player Health
 
 🎯 GAME MANAGEMENT
 
