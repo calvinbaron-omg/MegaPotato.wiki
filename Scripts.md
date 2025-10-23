@@ -92,7 +92,7 @@ Interacts with: Ground materials (applies textures)
 
 🔗 KEY INTERACTION FLOW
 
-Player Movement → Animation Controller → Visual feedback
+Player Movement → Animation Controller → Visual feedback \n
 Enemy Spawner → Enemy Movement → Player Health (damage)
 Player AutoAttack → Spell Creation → Enemy Health/Status → Score Manager
 Player Health → Game Manager → Scene restart
