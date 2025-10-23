@@ -40,6 +40,7 @@ SpellFrozenOrb.cs
 Purpose: Ice spell with slow effect
 Stats: 1.2s base cooldown, 30% slow chance, 3m AOE radius
 Interacts with: EnemyStatus (applies slow), EnemyHealth (deals damage)
+
 👾 ENEMY SYSTEM
 EnemyHealth.cs (inherits from Health)
 Purpose: Enemy-specific health and death handling
